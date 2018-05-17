@@ -1,5 +1,3 @@
-# Backends
-
 A "backend" in `wal-discord` is a scss file which is imported from `master.scss`, the main file from which the final css is generated.
 
 A backend must define 5 colors:
