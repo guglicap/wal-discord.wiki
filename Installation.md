@@ -1,3 +1,5 @@
+Clone the repo and symlink `wal-discord` to somewhere in your `PATH`.
+
 `wal-discord` strictly depends on `sassc`, `sed` and `bash`.
 
 However, it only generates a css file, and doesn't actually load it into Discord.  
