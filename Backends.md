@@ -35,3 +35,6 @@ This way, if you like the colors the default backends are generating, but want t
 
 Notice that, when importing other files, the path must be relative to `$HOME`.
 
+### Pull requests
+
+Pull requests adding custom backends for pywal themes are welcome :)
