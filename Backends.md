@@ -20,11 +20,11 @@ This allows for the creation of custom backends.
 
 Since the default backends are expecting the palette to be composed of different shades of the same color, some `pywal` themes don't work very well as they are composed of different colors.
 
-For instance, here is Gruvbox with the default `wal` backend: 
+For instance, here is Gruvbox with the default `wal` backend: ![gruvbox_wal](https://raw.githubusercontent.com/guglicap/wal-discord/master/images/gruvbox_wal.png)
 
 It's not too bad, but I think the red doesn't really fit the background color. I copied `backend-wal.scss` to `backend-gruvbox.scss` and changed `$colorAccent: $color1` to `$colorAccent: $color2`
 
-Here is the result, which, in my opinion, looks better:
+Here is the result, which, in my opinion, looks better: ![gruvbox_custom](https://raw.githubusercontent.com/guglicap/wal-discord/master/images/gruvbox_custom.png)
 
 Of course, this is personal taste, but you can change it however you want.
 
