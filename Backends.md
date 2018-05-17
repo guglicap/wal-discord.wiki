@@ -5,6 +5,7 @@ A backend must define 5 colors:
 * `bgDarker` - background color of the sidebars and the titlebar
 * `colorUrgent` - used for notifying of things like new messages
 * `colorAccent` - used on elements to encourage user interaction, is the background of the input bar, the search bar, the background when hovering channels, etc.
+* `fg` - used for text
 
 The reason for having different backends is that different pywal backends generate different palettes.
   
