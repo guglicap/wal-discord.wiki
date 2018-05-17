@@ -16,10 +16,3 @@ The resulting css file is located by default at `$HOME/.cache/wal-discord/style.
 | -s | Output to stdout |
 | -o \<filename\> | Output to $filename |
 | -b \<backend\> | Use $backend instead of default backend |
-
-## Tips
-
-You can use `wal-discord -s | xclip -selection clipboard` to copy the css to the clipboard, in order to paste it into BetterDiscord custom css menu.
-
-You can change the default backend by symlinking `$HOME/.config/wal-discord/backend-youwant.scss` to `$HOME/.config/wal-discord/backend.scss`
-
