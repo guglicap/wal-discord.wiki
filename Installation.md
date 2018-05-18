@@ -14,6 +14,9 @@ Once you have BeautifulDiscord installed, simply run `wal-discord; beautifuldisc
 
 ## Set-up with BetterDiscord
 
-Once you have BetterDiscord setup, you can use its Custom CSS menu to copy-paste the generated css.  
-One very simple way to do it is to run `wal-discord -s | xclip -selection clipboard` to copy the css to the clipboard.
+Once you have BetterDiscord setup, you can use its Custom CSS menu to apply the changes.
+
+The simplest way to do so is to add `@import "file:///home/user/.cache/wal-discord/style.css";`, hit Save and Update.
+ 
+Another way is to run `wal-discord -s | xclip -selection clipboard` to copy the css to the clipboard, then paste the result into the Custom CSS tab.
 
