@@ -16,14 +16,14 @@ The pywal haishoku backend, on the other hand, would generate 6 different shades
 
 ## Custom backends
 
-`wal-discord` accepts anything as a backend name as long as it can find a `$HOME/.config/wal-discord/backend-$name.scss` file.  
+`wal-discord` accepts anything as a backend name as long as it can find a `$HOME/.config/wal-discord/backends/$name.scss` file.  
 This allows for the creation of custom backends.
 
 Since the default backends are expecting the palette to be composed of different shades of the same color, some `pywal` themes don't work very well as they are composed of different colors.
 
 For instance, here is Gruvbox with the default `wal` backend: ![gruvbox_wal](https://raw.githubusercontent.com/guglicap/wal-discord/master/images/gruvbox_wal.png)
 
-It's not too bad, but I think the red doesn't really fit the background color. I copied `backend-wal.scss` to `backend-gruvbox.scss` and changed `$colorAccent: $color1` to `$colorAccent: $color2`
+It's not too bad, but I think the red doesn't really fit the background color. I copied `backends/wal.scss` to `backends/gruvbox.scss` and changed `$colorAccent: $color1` to `$colorAccent: $color2`
 
 Here is the result, which, in my opinion, looks better: ![gruvbox_custom](https://raw.githubusercontent.com/guglicap/wal-discord/master/images/gruvbox_custom.png)
 
@@ -31,9 +31,9 @@ Of course, this is personal taste, but you can change it however you want.
 
 It is also worth noting that you are not limited to setting colors in your backend file.  
 For example, you can define one to change the font by setting `.theme-dark { font-family: "Your font"; }`.  
-This way, if you like the colors the default backends are generating, but want to do modifications such as the above, you can define a custom backend, `@import ".config/wal-discord/backend.scss`, and append all your modificatons.
+This way, if you like the colors the default backends are generating, but want to do modifications such as the above, you can define a custom backend, `@import "backend.scss`, and append all your modificatons.
 
-Notice that, when importing other files, the path must be relative to `$HOME`.
+Notice that, when importing other files, the path must be relative to `$HOME/.config/wal-discord`.
 
 ### Pull requests
 
