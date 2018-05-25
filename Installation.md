@@ -16,5 +16,5 @@ Once you have BeautifulDiscord installed, simply run `wal-discord; beautifuldisc
 
 ## Set-up with BetterDiscord
 
-If you already have BetterDiscord setup, you're pretty much done, have a look at [Usage]() for information on how to apply the theme.
+If you already have BetterDiscord setup, you're pretty much done, have a look at [Usage](https://github.com/guglicap/wal-discord/wiki/Usage#using-with-betterdiscord) for information on how to apply the theme.
 
