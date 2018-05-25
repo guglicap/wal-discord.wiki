@@ -1,8 +1,9 @@
-Clone the repo and symlink `wal-discord` to somewhere in your `PATH`.
+Clone the repo and symlink the wal-discord script to somewhere in your `$PATH`.
 
-By default, `wal-discord` will copy the `config` folder to `$HOME/.config/wal-discord`. However, if you want to keep things up-to-date more easily you can symlink `$HOME/.config/wal-discord/master.scss` and `$HOME/.config/wal-discord/backends` to the respective folders in the repo `config` folder.
+By default, wal-discord will copy the repo `config` folder to `$HOME/.config/wal-discord`.  
+Symlinking `$HOME/.config/wal-discord/master.scss` and `$HOME/.config/wal-discord/backends` to the respective folders in the repo `config` folder will make it so that you can update `wal-discord` by updating the repository.
 
-`wal-discord` strictly depends on `sassc`, `sed` and `bash`.
+`wal-discord` strictly depends on `sassc` and `bash`.
 
 However, it only generates a css file, and doesn't actually load it into Discord.  
 
