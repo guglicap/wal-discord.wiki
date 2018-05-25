@@ -27,7 +27,7 @@ Assuming you performed the setup steps described in [Installation](https://githu
 
 The `-t` flag will do the following: 
 * prepend the generated css file with an header, this is needed for BetterDiscord to recognize this file as a theme
-* if `-o file` or `-s` were not specified, set `${HOME}/.config/BetterDiscord/themes/wal_discord.theme.css` as the output file
+* if `-o file` or `-s` were not specified, set `${HOME}/.config/BetterDiscord/themes/wal_discord.theme.css` as the output file, as long as `${HOME}/.config/BetterDiscord/themes/` exists.
 
 Thus, if you run `wal-discord -t [-b backend]`, you should end up with a BetterDiscord theme.  
 Unfortunately, BetterDiscord can't update themes on the fly, so every time you change something you need to reload Discord (with Ctrl-R, for example).
