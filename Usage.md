@@ -18,6 +18,7 @@ The resulting css file is located by default at `$HOME/.cache/wal-discord/style.
 | -b \<backend\> | Use $backend instead of default backend |
 | -u | force update of config files |
 | -t | generate BetterDiscord theme |
+| -x | generate Firefox theme |
 
 ## Using with BeautifulDiscord
 
